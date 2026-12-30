@@ -1,0 +1,26 @@
+# Secrets & environment files (NEVER commit)
+.env
+**/.env
+*.env
+!.env.example
+!**/.env.example
+
+# Python virtual environments & caches
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Temporary / OS / Excel lock files
+*.tmp.xlsx
+~$*.xlsx
+scratch_uat/
+desktop.ini
+Thumbs.db
+
+# Original guide PDF & duplicate code zip (excluded per owner preference)
+Cashless_Claim_Tracker_Guide_v2.1.pdf
+Cashless_Tracker_Code_v2.1.zip

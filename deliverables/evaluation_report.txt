@@ -1,0 +1,19 @@
+Mode: gemini
+Cases scored: 32 of 32 in the answer key
+Status accuracy: 100.0% (32/32)
+Faulty cases wrongly marked Complete: 0 of 20
+
+checker      Complete  Incomplete  NeedsReview
+expected                                      
+Complete           12           0            0
+Incomplete          0           4            0
+NeedsReview         0           0           16
+
+                           Problem  Cases  Precision     Recall
+Missing document (right one named)      4 100% (4/4) 100% (4/4)
+             Patient name mismatch      4 100% (4/4) 100% (4/4)
+            Policy number mismatch      4 100% (4/4) 100% (4/4)
+                   Unreadable file      4 100% (4/4) 100% (4/4)
+      Name or policy number absent      4 100% (4/4) 100% (4/4)
+
+Synthetic text PDFs only: measure again on real scans in a pilot before relying on this.

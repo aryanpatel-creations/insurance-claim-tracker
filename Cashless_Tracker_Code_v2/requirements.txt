@@ -1,0 +1,9 @@
+pypdf
+openpyxl
+pandas
+pyyaml
+python-dotenv
+pydantic>=2.0
+google-genai
+reportlab
+pytest

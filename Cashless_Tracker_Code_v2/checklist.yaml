@@ -1,0 +1,25 @@
+# Required documents per request type. EXAMPLE based on insurers' published cashless checklists
+# (Aditya Birla Health Insurance and Tata AIA cashless-claims pages). Every insurer/TPA differs:
+# confirm this list with the hospital's TPA desk during discovery and edit it here.
+# The test cases use placeholder names (Insurer A, B, C, TPA X) on purpose: no real company is being tested.
+doc_types:
+  preauth_form: "Cashless pre-authorisation request form, filled and signed"
+  policy_card: "Health insurance card / e-card / policy copy showing the policy number"
+  id_proof: "Government photo ID of the patient (Aadhaar, PAN, passport, driving licence)"
+  admission_note: "Doctor's consultation papers or admission note"
+  investigation_report: "Diagnostic or laboratory investigation report"
+  final_bill: "Final hospital bill with detailed break-up"
+  discharge_summary: "Discharge summary"
+  pharmacy_bill: "Pharmacy bills with prescriptions"
+  other: "Anything that is none of the above"
+
+required:
+  PREAUTH: [preauth_form, policy_card, id_proof, admission_note, investigation_report]
+  DISCHARGE: [final_bill, discharge_summary, investigation_report]
+
+# Details each document type is expected to show. If one can't be read, the case goes to NeedsReview.
+# Remove a type here if the hospital's real document doesn't carry that detail, or you'll get false alarms.
+must_show:
+  patient_name: [preauth_form, policy_card, id_proof, admission_note, investigation_report,
+                 final_bill, discharge_summary, pharmacy_bill]
+  policy_number: [preauth_form, policy_card, final_bill, discharge_summary]
